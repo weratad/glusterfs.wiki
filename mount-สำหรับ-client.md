@@ -1,0 +1,1 @@
+sudo mount -t glusterfs 10.130.33.84:/volume1 /var/www/html/web-storage/gluster-storage
